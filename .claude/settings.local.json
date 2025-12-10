@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir \"C:\\Users\\billy\\Desktop\\NFCulT-master\")",
+      "Bash(dir:*)",
+      "Bash(copy:*)",
+      "Bash(cmd /c \"xcopy AndroidManifest.xml app\\src\\main\\ /Y\")",
+      "Bash(cmd /c \"xcopy res\\* app\\src\\main\\res\\ /S /Y\")",
+      "Bash(taskkill:*)",
+      "Bash(timeout /t 2 /nobreak)",
+      "Bash(gradlew.bat clean:*)",
+      "Bash(cmd /c gradlew.bat clean --no-daemon)",
+      "Bash(./gradlew.bat assemble:*)",
+      "Bash(unzip:*)",
+      "Bash(\"C:/Users/billy/.gradle/wrapper/dists/gradle-8.5-all/gradle-8.5/bin/gradle.bat\" clean assemble --no-daemon)",
+      "Bash(\"C:/Users/billy/.gradle/wrapper/dists/gradle-8.5-all/gradle-8.5/bin/gradle.bat\" assemble --no-daemon)",
+      "Bash(cmd /c \"C:\\Users\\billy\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe\" devices)",
+      "Bash(\"C:\\Users\\billy\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe\" devices)",
+      "Bash(\"C:\\Users\\billy\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe\" install \"C:\\Users\\billy\\Desktop\\NFCulT-master\\app\\build\\outputs\\apk\\debug\\app-debug.apk\")",
+      "Bash(\"C:\\Users\\billy\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe\" install \"C:\\Users\\billy\\Desktop\\NFCulT-master\\bin\\NFCulT.apk\")",
+      "Bash(\"C:/Users/billy/.gradle/wrapper/dists/gradle-8.5-all/gradle-8.5/bin/gradle.bat\" clean assembleDebug --no-daemon)",
+      "Bash(\"C:\\Users\\billy\\AppData\\Local\\Android\\Sdk\\platform-tools\\adb.exe\" uninstall org.bughardy.nfcult)",
+      "Bash(cat:*)",
+      "Bash(git init:*)",
+      "Bash(git config:*)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)"
+    ]
+  }
+}

@@ -1,0 +1,113 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="org.bughardy.nfcult"
+4    android:versionCode="5"
+5    android:versionName="2.1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="32" />
+10
+11    <uses-permission android:name="android.permission.NFC" />
+11-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:6:2-58
+11-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:6:19-56
+12
+13    <application
+13-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:8:2-37:19
+14        android:allowBackup="true"
+14-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:9:9-35
+15        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+15-->[androidx.core:core:1.8.0] C:\Users\billy\.gradle\caches\transforms-3\cca5397754c8c88d2d66826a59a16fc3\transformed\core-1.8.0\AndroidManifest.xml:24:18-86
+16        android:debuggable="true"
+17        android:extractNativeLibs="true"
+18        android:icon="@drawable/ic_launcher"
+18-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:10:9-45
+19        android:label="@string/app_name"
+19-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:11:9-41
+20        android:theme="@style/Theme.AppCompat.Light.DarkActionBar" >
+20-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:12:9-67
+21        <activity
+21-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:13:9-36:20
+22            android:name="org.bughardy.nfcult.MainActivity"
+22-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:14:13-60
+23            android:configChanges="orientation|keyboardHidden"
+23-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:18:7-57
+24            android:exported="true"
+24-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:17:13-36
+25            android:label="@string/app_name"
+25-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:15:13-45
+26            android:screenOrientation="portrait" >
+26-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:16:13-49
+27            <intent-filter>
+27-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:19:13-22:29
+28                <action android:name="android.intent.action.MAIN" />
+28-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:20:17-69
+28-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:20:25-66
+29
+30                <category android:name="android.intent.category.LAUNCHER" />
+30-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:21:17-77
+30-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:21:27-74
+31            </intent-filter>
+32            <intent-filter>
+32-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:23:13-26:29
+33                <action android:name="android.nfc.action.TAG_DISCOVERED" />
+33-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:24:17-76
+33-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:24:25-73
+34
+35                <category android:name="android.intent.category.DEFAULT" />
+35-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:25:17-76
+35-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:25:27-73
+36            </intent-filter>
+37            <intent-filter>
+37-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:27:13-30:29
+38                <action android:name="android.nfc.action.TECH_DISCOVERED" />
+38-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:28:17-77
+38-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:28:25-74
+39
+40                <category android:name="android.intent.category.DEFAULT" />
+40-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:25:17-76
+40-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:25:27-73
+41            </intent-filter>
+42            <intent-filter>
+42-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:31:13-34:29
+43                <action android:name="android.nfc.action.NDEF_DISCOVERED" />
+43-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:32:17-77
+43-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:32:25-74
+44
+45                <category android:name="android.intent.category.DEFAULT" />
+45-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:25:17-76
+45-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:25:27-73
+46            </intent-filter>
+47
+48            <meta-data
+48-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:35:13-116
+49                android:name="android.nfc.action.TECH_DISCOVERED"
+49-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:35:24-73
+50                android:resource="@xml/nfc_tech_filter" />
+50-->C:\Users\billy\Desktop\NFCulT-master\app\src\main\AndroidManifest.xml:35:74-113
+51        </activity>
+52
+53        <provider
+53-->[androidx.emoji2:emoji2:1.2.0] C:\Users\billy\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+54            android:name="androidx.startup.InitializationProvider"
+54-->[androidx.emoji2:emoji2:1.2.0] C:\Users\billy\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:25:13-67
+55            android:authorities="org.bughardy.nfcult.androidx-startup"
+55-->[androidx.emoji2:emoji2:1.2.0] C:\Users\billy\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:26:13-68
+56            android:exported="false" >
+56-->[androidx.emoji2:emoji2:1.2.0] C:\Users\billy\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:27:13-37
+57            <meta-data
+57-->[androidx.emoji2:emoji2:1.2.0] C:\Users\billy\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+58                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+58-->[androidx.emoji2:emoji2:1.2.0] C:\Users\billy\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:30:17-75
+59                android:value="androidx.startup" />
+59-->[androidx.emoji2:emoji2:1.2.0] C:\Users\billy\.gradle\caches\transforms-3\acd7b7be712c1ada299bcfc81b726076\transformed\jetified-emoji2-1.2.0\AndroidManifest.xml:31:17-49
+60            <meta-data
+60-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\billy\.gradle\caches\transforms-3\2f569bc5cc97ee66011fd77f4e8c57ec\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+61                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+61-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\billy\.gradle\caches\transforms-3\2f569bc5cc97ee66011fd77f4e8c57ec\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+62                android:value="androidx.startup" />
+62-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\billy\.gradle\caches\transforms-3\2f569bc5cc97ee66011fd77f4e8c57ec\transformed\jetified-lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+63        </provider>
+64    </application>
+65
+66</manifest>

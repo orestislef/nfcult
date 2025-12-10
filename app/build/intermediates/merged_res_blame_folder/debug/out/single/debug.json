@@ -1,0 +1,66 @@
+[
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/layout_fragment_one.xml.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/layout/fragment_one.xml"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/drawable-hdpi_ic_launcher.png.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/drawable-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/layout_fragment_two.xml.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/layout/fragment_two.xml"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/menu_main.xml.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/menu/main.xml"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/drawable-xxhdpi_ic_launcher.png.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/drawable-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/layout_fragment_main.xml.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/layout/fragment_main.xml"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/layout_fragment_five.xml.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/layout/fragment_five.xml"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/drawable-xhdpi_ic_launcher.png.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/drawable-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/layout_fragment_edit_dump.xml.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/layout/fragment_edit_dump.xml"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/layout_activity_main.xml.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/layout/activity_main.xml"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/drawable-ldpi_ic_launcher.png.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/drawable-ldpi/ic_launcher.png"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/xml_nfc_tech_filter.xml.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/xml/nfc_tech_filter.xml"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/layout_custom_dialog.xml.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/layout/custom_dialog.xml"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/layout_fragment_three.xml.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/layout/fragment_three.xml"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/layout_fragment_four.xml.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/layout/fragment_four.xml"
+    },
+    {
+        "merged": "org.bughardy.nfcult.app-merged_res-28:/drawable-mdpi_ic_launcher.png.flat",
+        "source": "org.bughardy.nfcult.app-main-30:/drawable-mdpi/ic_launcher.png"
+    }
+]
